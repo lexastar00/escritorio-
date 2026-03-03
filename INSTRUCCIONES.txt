@@ -1,0 +1,59 @@
+# SISTEMA DE EDUCACIÓN DUAL - INSTALACIÓN RÁPIDA
+
+## 📁 ARCHIVOS PARA DESCARGAR:
+
+### 1. Sistema Completo (ZIP)
+**Archivo:** sistema-educacion-dual-completo.zip
+**Tamaño:** ~100 KB (sin node_modules)
+
+## 🚀 INSTALACIÓN EN 3 PASOS:
+
+### PASO 1: Descomprimir
+Descomprime el archivo ZIP en tu computadora
+
+### PASO 2: Instalar dependencias
+Abre una terminal en la carpeta del proyecto y ejecuta:
+```
+npm install
+```
+
+### PASO 3: Iniciar el sistema
+```
+npm run dev
+```
+
+Abre tu navegador en: http://localhost:5173
+
+## 🔑 USUARIOS DE PRUEBA:
+
+### Administrador
+- Email: admin@educaciondual.mx  
+- Password: admin123
+
+### Acceso Rápido
+El sistema incluye botones de "Acceso rápido" en la pantalla de login
+
+## ✅ QUÉ INCLUYE:
+
+- ✔️ Sistema de Login/Registro
+- ✔️ Dashboard con gráficos
+- ✔️ Gestión de Estudiantes
+- ✔️ Gestión de Empresas  
+- ✔️ Control de Mentores
+- ✔️ Administración de Programas
+- ✔️ Sistema de Evaluaciones
+- ✔️ Generación de Reportes
+- ✔️ Panel de Configuración
+
+## 📱 100% RESPONSIVO
+Funciona en computadora, tablet y celular
+
+## 🎨 TECNOLOGÍAS:
+- React 18
+- Vite
+- TailwindCSS
+- Gráficos interactivos
+- Animaciones profesionales
+
+---
+Sistema completamente funcional y listo para usar
